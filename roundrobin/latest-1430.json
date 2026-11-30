@@ -1,48 +1,69 @@
 {
   "schema_version": 1,
   "collector": "legacy ENB homepage date-card parser + authoritative datePublished audit",
-  "generated_at": "2026-11-27T14:38:09.951573+08:00",
+  "generated_at": "2026-11-30T14:30:01.216579+08:00",
   "timezone": "Australia/Perth",
-  "target_date": "2026-11-27",
-  "reporting_window_start": "2026-11-27T00:00:00+08:00",
-  "reporting_window_end": "2026-11-27T14:30:00+08:00",
-  "audit_through": "2026-11-27T14:30:00+08:00",
-  "homepage_candidates": 5,
+  "target_date": "2026-11-30",
+  "reporting_window_start": "2026-11-30T00:00:00+08:00",
+  "reporting_window_end": "2026-11-30T14:30:00+08:00",
+  "audit_through": "2026-11-30T14:30:00+08:00",
+  "homepage_candidates": 8,
   "status": "complete",
   "stories": [
     {
-      "headline": "Australia finally gets the domestic gas reservation scheme it deserves",
-      "standfirst": "But who in the sector actually wants it?",
-      "url": "https://www.energynewsbulletin.net/policy/news-analysis/4540102/australia-finally-domestic-gas-reservation-scheme-deserves",
-      "datePublished": "2026-11-27T10:51:27+08:00",
+      "headline": "Amplitude and energy sector welcome new Coalition govt into power in Vic",
+      "standfirst": "Manifesto promises O&G boost at renewables' expense",
+      "url": "https://www.energynewsbulletin.net/policy/news-analysis/4540163/amplitude-energy-sector-welcome-coalition-govt-power-vic",
+      "datePublished": "2026-11-30T14:12:12+08:00",
       "publication_metadata_source": "published-time metadata"
     },
     {
-      "headline": "Mid-tier firms announce gas project updates",
-      "standfirst": "Companies highlight financial plays, successful energisation, and water-logged wells",
-      "url": "https://www.energynewsbulletin.net/operations/news-articles/4540111/mid-tier-firms-announce-gas-project-updates",
-      "datePublished": "2026-11-27T12:03:36+08:00",
+      "headline": "Woodside and Chevron complete asset swap announced in 2024",
+      "standfirst": "Comes as majors consolidate portfolios across a number of key projects",
+      "url": "https://www.energynewsbulletin.net/operations/news-analysis/4540175/woodside-chevron-complete-asset-swap-announced-2024",
+      "datePublished": "2026-11-30T13:20:02+08:00",
       "publication_metadata_source": "published-time metadata"
     },
     {
-      "headline": "CIS opens tender 12 for renewable energy",
-      "standfirst": "Up to 5GW of renewable energy is expected to be added into the NEM",
-      "url": "https://www.energynewsbulletin.net/energy-transition/news-articles/4540114/cis-tender-renewable-energy",
-      "datePublished": "2026-11-27T13:11:13+08:00",
+      "headline": "Finder takes FID on Timor-Leste Kuda Tasi and Jahal oil project",
+      "standfirst": "First oil targeted for 2028",
+      "url": "https://www.energynewsbulletin.net/operations/news-analysis/4540159/finder-takes-fid-timor-leste-kuda-tasi-jahal-oil-project",
+      "datePublished": "2026-11-30T11:00:40+08:00",
       "publication_metadata_source": "published-time metadata"
     },
     {
-      "headline": "Keeping up with APAC",
-      "standfirst": "ENB's weekly look at APAC",
-      "url": "https://www.energynewsbulletin.net/global/news-articles/4540099/keeping-apac",
-      "datePublished": "2026-11-27T10:23:38+08:00",
+      "headline": "Decom plan for Eraring Power Station submitted to NEPA",
+      "standfirst": "Origin Energy plans to retire Australia's largest coal-fired power station in April 2029",
+      "url": "https://www.energynewsbulletin.net/energy-transition/news-articles/4540179/decom-plan-eraring-power-station-submitted-nepa",
+      "datePublished": "2026-11-30T13:59:54+08:00",
       "publication_metadata_source": "published-time metadata"
     },
     {
-      "headline": "News in brief",
-      "standfirst": "",
-      "url": "https://www.energynewsbulletin.net/global/news-in-brief/4540104/news-brief",
-      "datePublished": "2026-11-27T11:12:08+08:00",
+      "headline": "Jadestone calls for shareholders to reject Prima's resolutions",
+      "standfirst": "A requisitioned general meeting will be held on 21 December",
+      "url": "https://www.energynewsbulletin.net/markets/news-articles/4540173/jadestone-calls-shareholders-reject-primas-resolutions",
+      "datePublished": "2026-11-30T13:57:02+08:00",
+      "publication_metadata_source": "published-time metadata"
+    },
+    {
+      "headline": "The Europeans are coming",
+      "standfirst": "And they’re bringing new renewable developments with them",
+      "url": "https://www.energynewsbulletin.net/energy-transition/news-analysis/4540180/europeans-coming",
+      "datePublished": "2026-11-30T13:52:53+08:00",
+      "publication_metadata_source": "published-time metadata"
+    },
+    {
+      "headline": "Forrest-backed Squadron cut 45 jobs",
+      "standfirst": "Comes as the company treads choppy market conditions",
+      "url": "https://www.energynewsbulletin.net/energy-transition/news-analysis/4540160/forrest-backed-squadron-cut-jobs",
+      "datePublished": "2026-11-30T10:55:32+08:00",
+      "publication_metadata_source": "published-time metadata"
+    },
+    {
+      "headline": "Slugcatcher: Hancock could buy Strike as LNG moves into sight",
+      "standfirst": "The two companies have a JV in the West Erregulla gas field in the northern Perth Basin",
+      "url": "https://www.energynewsbulletin.net/opinion/opinion-articles/4540154/slugcatcher-hancock-strike-lng-moves-sight",
+      "datePublished": "2026-11-30T09:52:55+08:00",
       "publication_metadata_source": "published-time metadata"
     }
   ],
