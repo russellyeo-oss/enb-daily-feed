@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
   "collector": "legacy ENB homepage date-card parser + authoritative datePublished audit",
-  "generated_at": "2026-12-03T14:30:01.122364+08:00",
+  "generated_at": "2026-12-03T14:50:27.854497+08:00",
   "timezone": "Australia/Perth",
   "target_date": "2026-12-03",
   "reporting_window_start": "2026-12-03T00:00:00+08:00",
   "reporting_window_end": "2026-12-03T14:30:00+08:00",
   "audit_through": "2026-12-03T14:30:00+08:00",
-  "homepage_candidates": 3,
+  "homepage_candidates": 6,
   "status": "complete",
   "stories": [
     {
@@ -33,5 +33,30 @@
     }
   ],
   "unresolved": [],
-  "excluded": []
+  "excluded": [
+    {
+      "headline": "Viva get an initial $200m insurance payout in the wake of April fire at Geelong refinery",
+      "standfirst": "But without govt support, is there a viable future for the facility?",
+      "url": "https://www.energynewsbulletin.net/operations/news-analysis/4540388/viva-initial-usd200m-insurance-payout-wake-april-geelong-refinery",
+      "datePublished": "2026-12-03T14:41:04+08:00",
+      "publication_metadata_source": "published-time metadata",
+      "reason": "original publication time is after this collector run/cutoff"
+    },
+    {
+      "headline": "Renewable-powered data centres economical, Climateworks Centre reports",
+      "standfirst": "Ditching the gas can make the facilities up to 70% cheaper to operate",
+      "url": "https://www.energynewsbulletin.net/energy-transition/news-articles/4540384/renewable-powered-centres-economical-climateworks-centre-reports",
+      "datePublished": "2026-12-03T14:42:00+08:00",
+      "publication_metadata_source": "published-time metadata",
+      "reason": "original publication time is after this collector run/cutoff"
+    },
+    {
+      "headline": "NZEA applies for community of interest determination for Collie Power Station",
+      "standfirst": "The coal-fired generation facility in WA is set to close in October 2027",
+      "url": "https://www.energynewsbulletin.net/energy-transition/news-articles/4540387/nzea-applies-community-interest-determination-collie-power-station",
+      "datePublished": "2026-12-03T14:47:20+08:00",
+      "publication_metadata_source": "published-time metadata",
+      "reason": "original publication time is after this collector run/cutoff"
+    }
+  ]
 }
