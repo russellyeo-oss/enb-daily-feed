@@ -1,41 +1,34 @@
 {
   "schema_version": 1,
   "collector": "legacy ENB homepage date-card parser + authoritative datePublished audit",
-  "generated_at": "2026-12-02T14:52:22.133136+08:00",
+  "generated_at": "2026-12-03T14:30:01.122364+08:00",
   "timezone": "Australia/Perth",
-  "target_date": "2026-12-02",
-  "reporting_window_start": "2026-12-02T00:00:00+08:00",
-  "reporting_window_end": "2026-12-02T14:30:00+08:00",
-  "audit_through": "2026-12-02T14:30:00+08:00",
-  "homepage_candidates": 4,
+  "target_date": "2026-12-03",
+  "reporting_window_start": "2026-12-03T00:00:00+08:00",
+  "reporting_window_end": "2026-12-03T14:30:00+08:00",
+  "audit_through": "2026-12-03T14:30:00+08:00",
+  "homepage_candidates": 3,
   "status": "complete",
   "stories": [
     {
-      "headline": "Santos watches as new largest investor snap up +13%",
-      "standfirst": "What's next to come from MidOcean?",
-      "url": "https://www.energynewsbulletin.net/operations/news-analysis/4540308/santos-watches-largest-investor-snap",
-      "datePublished": "2026-12-02T11:51:23+08:00",
+      "headline": "With Santos chair stepping down at April AGM and MidOcean promising no more moves until May, is a takeover approaching?",
+      "standfirst": "Comes as Santos gets a lucrative win against Fluor in decade old GLNG construction tussle",
+      "url": "https://www.energynewsbulletin.net/operations/news-analysis/4540375/santos-chair-stepping-april-agm-midocean-promises-buying-til-takeover-prepped",
+      "datePublished": "2026-12-03T12:47:02+08:00",
       "publication_metadata_source": "published-time metadata"
     },
     {
-      "headline": "Projects start on NEPA pathway, but AEMO warns proof is in the pudding",
-      "standfirst": "Watt hails NEPA success as companies try to tick of milestones",
-      "url": "https://www.energynewsbulletin.net/energy-transition/news-articles/4540320/projects-start-nepa-pathway-aemo-warns-proof-pudding",
-      "datePublished": "2026-12-02T14:21:28+08:00",
+      "headline": "Bowen tells Liberal-led states to stay the course on energy transition",
+      "standfirst": "Comes as new AEMC report says power prices will rise unless rollout accelerates",
+      "url": "https://www.energynewsbulletin.net/energy-transition/news-articles/4540377/bowen-tells-liberal-led-stay-course-energy-transition",
+      "datePublished": "2026-12-03T13:00:47+08:00",
       "publication_metadata_source": "published-time metadata"
     },
     {
-      "headline": "ENGIE faces yet another allegation of breaking Vic energy laws",
-      "standfirst": "The company has a long list of infractions from the Essential Services Commission since 2018",
-      "url": "https://www.energynewsbulletin.net/markets/news-analysis/4540298/engie-allegation-breaking-vic-energy-laws",
-      "datePublished": "2026-12-02T10:54:37+08:00",
-      "publication_metadata_source": "published-time metadata"
-    },
-    {
-      "headline": "Movers and shakers",
-      "standfirst": "Who's up, who's down? Who's in, who's out?",
-      "url": "https://www.energynewsbulletin.net/global/news-articles/4540295/movers-shakers",
-      "datePublished": "2026-12-02T10:51:44+08:00",
+      "headline": "The Analyst's Take: Australia's net zero pathway needs plan for 2027",
+      "standfirst": "Our regular columnists give their views of what's in the news",
+      "url": "https://www.energynewsbulletin.net/opinion/opinion-articles/4540357/analysts-australia-net-zero-pathway-plan-2027",
+      "datePublished": "2026-12-03T10:11:12+08:00",
       "publication_metadata_source": "published-time metadata"
     }
   ],
