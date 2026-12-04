@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
   "collector": "legacy ENB homepage date-card parser + authoritative datePublished audit",
-  "generated_at": "2026-12-04T14:30:00.329076+08:00",
+  "generated_at": "2026-12-04T14:36:18.165415+08:00",
   "timezone": "Australia/Perth",
   "target_date": "2026-12-04",
   "reporting_window_start": "2026-12-04T00:00:00+08:00",
   "reporting_window_end": "2026-12-04T14:30:00+08:00",
   "audit_through": "2026-12-04T14:30:00+08:00",
   "homepage_candidates": 7,
-  "status": "incomplete",
+  "status": "complete",
   "stories": [
     {
       "headline": "Santos, Beach strike deal on Taroom assets",
@@ -29,6 +29,13 @@
       "standfirst": "Parties agree to assess technical and commercial potential of phase 2 and gas monetisation",
       "url": "https://www.energynewsbulletin.net/operations/news-articles/4540425/woodside-senegal-affirm-future-development-prospects-sangomar-oil-field",
       "datePublished": "2026-12-04T10:12:36+08:00",
+      "publication_metadata_source": "published-time metadata"
+    },
+    {
+      "headline": "Keeping up with APAC",
+      "standfirst": "ENB's weekly look at APAC",
+      "url": "https://www.energynewsbulletin.net/global/news-articles/4540431/keeping-apac",
+      "datePublished": "2026-12-04T11:34:38+08:00",
       "publication_metadata_source": "published-time metadata"
     },
     {
@@ -53,13 +60,6 @@
       "publication_metadata_source": "published-time metadata"
     }
   ],
-  "unresolved": [
-    {
-      "headline": "Keeping up with APAC",
-      "standfirst": "ENB's weekly look at APAC",
-      "url": "https://www.energynewsbulletin.net/global/news-articles/4540431/keeping-apac",
-      "reason": "article metadata fetch failed: HTTPError: 503 Server Error: Service Unavailable for url: https://www.energynewsbulletin.net/global/news-articles/4540431/keeping-apac"
-    }
-  ],
+  "unresolved": [],
   "excluded": []
 }
