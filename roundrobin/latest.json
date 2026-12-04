@@ -1,34 +1,62 @@
 {
   "schema_version": 1,
   "collector": "legacy ENB homepage date-card parser + authoritative datePublished audit",
-  "generated_at": "2026-12-03T13:37:03.316378+08:00",
+  "generated_at": "2026-12-04T13:30:37.492059+08:00",
   "timezone": "Australia/Perth",
-  "target_date": "2026-12-03",
-  "reporting_window_start": "2026-12-03T00:00:00+08:00",
-  "reporting_window_end": "2026-12-03T13:30:00+08:00",
-  "audit_through": "2026-12-03T13:30:00+08:00",
-  "homepage_candidates": 3,
+  "target_date": "2026-12-04",
+  "reporting_window_start": "2026-12-04T00:00:00+08:00",
+  "reporting_window_end": "2026-12-04T13:30:00+08:00",
+  "audit_through": "2026-12-04T13:30:00+08:00",
+  "homepage_candidates": 7,
   "status": "complete",
   "stories": [
     {
-      "headline": "With Santos chair stepping down at April AGM and MidOcean promising no more moves until May, is a takeover approaching?",
-      "standfirst": "Comes as Santos gets a lucrative win against Fluor in decade old GLNG construction tussle",
-      "url": "https://www.energynewsbulletin.net/operations/news-analysis/4540375/santos-chair-stepping-april-agm-midocean-promises-buying-til-takeover-prepped",
-      "datePublished": "2026-12-03T12:47:02+08:00",
+      "headline": "Santos, Beach strike deal on Taroom assets",
+      "standfirst": "With Lorelle-3/3H in its sights, Beach to hold a key well in the region",
+      "url": "https://www.energynewsbulletin.net/exploration/news-analysis/4540438/santos-beach-strike-deal-taroom-assets",
+      "datePublished": "2026-12-04T12:10:46+08:00",
       "publication_metadata_source": "published-time metadata"
     },
     {
-      "headline": "Bowen tells Liberal-led states to stay the course on energy transition",
-      "standfirst": "Comes as new AEMC report says power prices will rise unless rollout accelerates",
-      "url": "https://www.energynewsbulletin.net/energy-transition/news-articles/4540377/bowen-tells-liberal-led-stay-course-energy-transition",
-      "datePublished": "2026-12-03T13:00:47+08:00",
+      "headline": "Beetaloo Energy's Carpentaria gas facility to be ready commissioning this year",
+      "standfirst": "Comes as NT section of APA's NT-Qld pipeline is referred for assessment",
+      "url": "https://www.energynewsbulletin.net/operations/news-analysis/4540437/beetaloo-energy-completes-carpentaria-gas-plant",
+      "datePublished": "2026-12-04T12:00:20+08:00",
       "publication_metadata_source": "published-time metadata"
     },
     {
-      "headline": "The Analyst's Take: Australia's net zero pathway needs plan for 2027",
-      "standfirst": "Our regular columnists give their views of what's in the news",
-      "url": "https://www.energynewsbulletin.net/opinion/opinion-articles/4540357/analysts-australia-net-zero-pathway-plan-2027",
-      "datePublished": "2026-12-03T10:11:12+08:00",
+      "headline": "Woodside and Senegal affirm future development prospects of Sangomar oil field",
+      "standfirst": "Parties agree to assess technical and commercial potential of phase 2 and gas monetisation",
+      "url": "https://www.energynewsbulletin.net/operations/news-articles/4540425/woodside-senegal-affirm-future-development-prospects-sangomar-oil-field",
+      "datePublished": "2026-12-04T10:12:36+08:00",
+      "publication_metadata_source": "published-time metadata"
+    },
+    {
+      "headline": "Keeping up with APAC",
+      "standfirst": "ENB's weekly look at APAC",
+      "url": "https://www.energynewsbulletin.net/global/news-articles/4540431/keeping-apac",
+      "datePublished": "2026-12-04T11:34:38+08:00",
+      "publication_metadata_source": "published-time metadata"
+    },
+    {
+      "headline": "Pacific Hydro and Worley charged over alleged unsafe operation and maintenance of Vic wind farm",
+      "standfirst": "Court case comes after 2024 turbine fire",
+      "url": "https://www.energynewsbulletin.net/energy-transition/news-articles/4540428/pacific-hydro-worley-charged-alleged-unsafe-operation-maintenance-vic-wind-farm",
+      "datePublished": "2026-12-04T10:34:10+08:00",
+      "publication_metadata_source": "published-time metadata"
+    },
+    {
+      "headline": "From the editor: festive spirit of giving and taking",
+      "standfirst": "A look back over the week that was",
+      "url": "https://www.energynewsbulletin.net/opinion/opinion-articles/4540422/editor-festive-spirit-giving-taking",
+      "datePublished": "2026-12-04T08:46:53+08:00",
+      "publication_metadata_source": "published-time metadata"
+    },
+    {
+      "headline": "News in brief",
+      "standfirst": "",
+      "url": "https://www.energynewsbulletin.net/global/news-in-brief/4540440/news-brief",
+      "datePublished": "2026-12-04T12:25:37+08:00",
       "publication_metadata_source": "published-time metadata"
     }
   ],
