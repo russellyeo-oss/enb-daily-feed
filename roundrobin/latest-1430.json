@@ -1,65 +1,65 @@
 {
   "schema_version": 1,
   "collector": "legacy ENB homepage date-card parser + authoritative datePublished audit",
-  "generated_at": "2026-12-04T14:37:48.307601+08:00",
+  "generated_at": "2026-12-07T14:30:01.042357+08:00",
   "timezone": "Australia/Perth",
-  "target_date": "2026-12-04",
-  "reporting_window_start": "2026-12-04T00:00:00+08:00",
-  "reporting_window_end": "2026-12-04T14:30:00+08:00",
-  "audit_through": "2026-12-04T14:30:00+08:00",
+  "target_date": "2026-12-07",
+  "reporting_window_start": "2026-12-07T00:00:00+08:00",
+  "reporting_window_end": "2026-12-07T14:30:00+08:00",
+  "audit_through": "2026-12-07T14:30:00+08:00",
   "homepage_candidates": 7,
-  "status": "complete",
+  "status": "incomplete",
   "stories": [
     {
-      "headline": "Santos, Beach strike deal on Taroom assets",
-      "standfirst": "With Lorelle-3/3H in its sights, Beach to hold a key well in the region",
-      "url": "https://www.energynewsbulletin.net/exploration/news-analysis/4540438/santos-beach-strike-deal-taroom-assets",
-      "datePublished": "2026-12-04T12:10:46+08:00",
+      "headline": "Strike $40M capital placement bolstered by $25M Hancock injection",
+      "standfirst": "The company transitions to cash generation focus",
+      "url": "https://www.energynewsbulletin.net/operations/news-articles/4540486/strike-usd40m-capital-placement-bolstered-usd25m-hancock-injection",
+      "datePublished": "2026-12-07T10:42:43+08:00",
       "publication_metadata_source": "published-time metadata"
     },
     {
-      "headline": "Beetaloo Energy's Carpentaria gas facility to be ready commissioning this year",
-      "standfirst": "Comes as NT section of APA's NT-Qld pipeline is referred for assessment",
-      "url": "https://www.energynewsbulletin.net/operations/news-analysis/4540437/beetaloo-energy-completes-carpentaria-gas-plant",
-      "datePublished": "2026-12-04T12:00:20+08:00",
+      "headline": "Omega to drill new Canyon North-2 Taroom well",
+      "standfirst": "Comes after Canyon North-1 showed promising evidence of over-pressured oil and gas",
+      "url": "https://www.energynewsbulletin.net/exploration/news-analysis/4540496/omega-drill-canyon-north-taroom",
+      "datePublished": "2026-12-07T12:09:01+08:00",
       "publication_metadata_source": "published-time metadata"
     },
     {
-      "headline": "Woodside and Senegal affirm future development prospects of Sangomar oil field",
-      "standfirst": "Parties agree to assess technical and commercial potential of phase 2 and gas monetisation",
-      "url": "https://www.energynewsbulletin.net/operations/news-articles/4540425/woodside-senegal-affirm-future-development-prospects-sangomar-oil-field",
-      "datePublished": "2026-12-04T10:12:36+08:00",
+      "headline": "Carpe diem: Aussies make the best of a crisis with record exploration and LNG stats",
+      "standfirst": "EnergyQuest: Australia on \"cusp of setting a new quarterly record for LNG exports\"",
+      "url": "https://www.energynewsbulletin.net/data/news-analysis/4540494/carpe-diem-aussies-best-crisis-record-exploration-lng-stats",
+      "datePublished": "2026-12-07T11:56:35+08:00",
       "publication_metadata_source": "published-time metadata"
     },
     {
-      "headline": "Keeping up with APAC",
-      "standfirst": "ENB's weekly look at APAC",
-      "url": "https://www.energynewsbulletin.net/global/news-articles/4540431/keeping-apac",
-      "datePublished": "2026-12-04T11:34:38+08:00",
+      "headline": "AER to challenge AGL appeal which cleared them of CentrePay concerns",
+      "standfirst": "Long running court battle isn't over yet",
+      "url": "https://www.energynewsbulletin.net/operations/news-articles/4540505/aer-challenge-agl-appeal-cleared-centrepay-concerns",
+      "datePublished": "2026-12-07T13:59:27+08:00",
       "publication_metadata_source": "published-time metadata"
     },
     {
-      "headline": "Pacific Hydro and Worley charged over alleged unsafe operation and maintenance of Vic wind farm",
-      "standfirst": "Court case comes after 2024 turbine fire",
-      "url": "https://www.energynewsbulletin.net/energy-transition/news-articles/4540428/pacific-hydro-worley-charged-alleged-unsafe-operation-maintenance-vic-wind-farm",
-      "datePublished": "2026-12-04T10:34:10+08:00",
-      "publication_metadata_source": "published-time metadata"
-    },
-    {
-      "headline": "From the editor: festive spirit of giving and taking",
-      "standfirst": "A look back over the week that was",
-      "url": "https://www.energynewsbulletin.net/opinion/opinion-articles/4540422/editor-festive-spirit-giving-taking",
-      "datePublished": "2026-12-04T08:46:53+08:00",
+      "headline": "Slugcatcher: Santos break-up edges closer",
+      "standfirst": "Will it be broken up or break up itself?",
+      "url": "https://www.energynewsbulletin.net/opinion/opinion-articles/4540483/slugcatcher-santos-break-edges-closer",
+      "datePublished": "2026-12-07T08:59:08+08:00",
       "publication_metadata_source": "published-time metadata"
     },
     {
       "headline": "News in brief",
       "standfirst": "",
-      "url": "https://www.energynewsbulletin.net/global/news-in-brief/4540440/news-brief",
-      "datePublished": "2026-12-04T12:25:37+08:00",
+      "url": "https://www.energynewsbulletin.net/global/news-in-brief/4540495/news-brief",
+      "datePublished": "2026-12-07T12:02:03+08:00",
       "publication_metadata_source": "published-time metadata"
     }
   ],
-  "unresolved": [],
+  "unresolved": [
+    {
+      "headline": "WA govt rolls out plan for new gas fired power station",
+      "standfirst": "Greens scoff at pledges the plan is supportive of renewable rollout",
+      "url": "https://www.energynewsbulletin.net/operations/news-analysis/4540493/wa-govt-rolls-plan-gas-fired-power-station",
+      "reason": "article metadata fetch failed: HTTPError: 503 Server Error: Service Unavailable for url: https://www.energynewsbulletin.net/operations/news-analysis/4540493/wa-govt-rolls-plan-gas-fired-power-station"
+    }
+  ],
   "excluded": []
 }
