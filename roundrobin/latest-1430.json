@@ -1,15 +1,22 @@
 {
   "schema_version": 1,
   "collector": "legacy ENB homepage date-card parser + authoritative datePublished audit",
-  "generated_at": "2026-12-07T14:30:01.042357+08:00",
+  "generated_at": "2026-12-07T14:48:22.411251+08:00",
   "timezone": "Australia/Perth",
   "target_date": "2026-12-07",
   "reporting_window_start": "2026-12-07T00:00:00+08:00",
   "reporting_window_end": "2026-12-07T14:30:00+08:00",
   "audit_through": "2026-12-07T14:30:00+08:00",
   "homepage_candidates": 7,
-  "status": "incomplete",
+  "status": "complete",
   "stories": [
+    {
+      "headline": "WA govt rolls out plan for new gas fired power station",
+      "standfirst": "Greens scoff at pledges the plan is supportive of renewable rollout",
+      "url": "https://www.energynewsbulletin.net/operations/news-analysis/4540493/wa-govt-rolls-plan-gas-fired-power-station",
+      "datePublished": "2026-12-07T13:34:48+08:00",
+      "publication_metadata_source": "published-time metadata"
+    },
     {
       "headline": "Strike $40M capital placement bolstered by $25M Hancock injection",
       "standfirst": "The company transitions to cash generation focus",
@@ -53,13 +60,6 @@
       "publication_metadata_source": "published-time metadata"
     }
   ],
-  "unresolved": [
-    {
-      "headline": "WA govt rolls out plan for new gas fired power station",
-      "standfirst": "Greens scoff at pledges the plan is supportive of renewable rollout",
-      "url": "https://www.energynewsbulletin.net/operations/news-analysis/4540493/wa-govt-rolls-plan-gas-fired-power-station",
-      "reason": "article metadata fetch failed: HTTPError: 503 Server Error: Service Unavailable for url: https://www.energynewsbulletin.net/operations/news-analysis/4540493/wa-govt-rolls-plan-gas-fired-power-station"
-    }
-  ],
+  "unresolved": [],
   "excluded": []
 }
