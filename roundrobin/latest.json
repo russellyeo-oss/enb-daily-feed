@@ -1,60 +1,37 @@
 {
   "schema_version": 1,
   "collector": "legacy ENB homepage date-card parser + authoritative datePublished audit",
-  "generated_at": "2026-12-07T13:35:33.184893+08:00",
+  "generated_at": "2026-12-08T13:30:01.301095+08:00",
   "timezone": "Australia/Perth",
-  "target_date": "2026-12-07",
-  "reporting_window_start": "2026-12-07T00:00:00+08:00",
-  "reporting_window_end": "2026-12-07T13:30:00+08:00",
-  "audit_through": "2026-12-07T13:30:00+08:00",
-  "homepage_candidates": 6,
+  "target_date": "2026-12-08",
+  "reporting_window_start": "2026-12-08T00:00:00+08:00",
+  "reporting_window_end": "2026-12-08T13:30:00+08:00",
+  "audit_through": "2026-12-08T13:30:00+08:00",
+  "homepage_candidates": 3,
   "status": "complete",
   "stories": [
     {
-      "headline": "Strike $40M capital placement bolstered by $25M Hancock injection",
-      "standfirst": "The company transitions to cash generation focus",
-      "url": "https://www.energynewsbulletin.net/operations/news-articles/4540486/strike-usd40m-capital-placement-bolstered-usd25m-hancock-injection",
-      "datePublished": "2026-12-07T10:42:43+08:00",
+      "headline": "Rumours of Santos takeover talks between EIG and XRG declared false",
+      "standfirst": "Sources tell ENB no talks have taken place",
+      "url": "https://www.energynewsbulletin.net/operations/news-analysis/4540557/rumours-santos-takeover-talks-eig-xrg-declared-false",
+      "datePublished": "2026-12-08T13:25:35+08:00",
       "publication_metadata_source": "published-time metadata"
     },
     {
-      "headline": "Omega to drill new Canyon North-2 Taroom well",
-      "standfirst": "Comes after Canyon North-1 showed promising evidence of over-pressured oil and gas",
-      "url": "https://www.energynewsbulletin.net/exploration/news-analysis/4540496/omega-drill-canyon-north-taroom",
-      "datePublished": "2026-12-07T12:09:01+08:00",
+      "headline": "Elixir leadership challenge from Omega, their biggest shareholder",
+      "standfirst": "Omega calls for Elixir chair Richard Cottee and CEO Stuart Nicholls to go over Beach farmout deal",
+      "url": "https://www.energynewsbulletin.net/operations/news-analysis/4540553/elixir-leadership-challenge-omega-biggest-shareholder",
+      "datePublished": "2026-12-08T13:08:15+08:00",
       "publication_metadata_source": "published-time metadata"
     },
     {
-      "headline": "Carpe diem: Aussies make the best of a crisis with record exploration and LNG stats",
-      "standfirst": "EnergyQuest: Australia on \"cusp of setting a new quarterly record for LNG exports\"",
-      "url": "https://www.energynewsbulletin.net/data/news-analysis/4540494/carpe-diem-aussies-best-crisis-record-exploration-lng-stats",
-      "datePublished": "2026-12-07T11:56:35+08:00",
-      "publication_metadata_source": "published-time metadata"
-    },
-    {
-      "headline": "Slugcatcher: Santos break-up edges closer",
-      "standfirst": "Company chief Liz Westcott has whipped Woodside into shape over the last 12 months.",
-      "url": "https://www.energynewsbulletin.net/opinion/opinion-articles/4540483/slugcatcher-santos-break-edges-closer",
-      "datePublished": "2026-12-07T08:59:08+08:00",
-      "publication_metadata_source": "published-time metadata"
-    },
-    {
-      "headline": "News in brief",
-      "standfirst": "",
-      "url": "https://www.energynewsbulletin.net/global/news-in-brief/4540495/news-brief",
-      "datePublished": "2026-12-07T12:02:03+08:00",
+      "headline": "ASX junior wrap",
+      "standfirst": "ENB's weekly look at what Australian juniors are doing",
+      "url": "https://www.energynewsbulletin.net/global/news-articles/4540554/asx-junior-wrap",
+      "datePublished": "2026-12-08T13:16:49+08:00",
       "publication_metadata_source": "published-time metadata"
     }
   ],
   "unresolved": [],
-  "excluded": [
-    {
-      "headline": "WA govt rolls out plan for new gas fired power station",
-      "standfirst": "Greens scoff at pledges the plan is supportive of renewable rollout",
-      "url": "https://www.energynewsbulletin.net/operations/news-analysis/4540493/wa-govt-rolls-plan-gas-fired-power-station",
-      "datePublished": "2026-12-07T13:34:48+08:00",
-      "publication_metadata_source": "published-time metadata",
-      "reason": "original publication time is after this collector run/cutoff"
-    }
-  ]
+  "excluded": []
 }
