@@ -1,41 +1,62 @@
 {
   "schema_version": 1,
   "collector": "legacy ENB homepage date-card parser + authoritative datePublished audit",
-  "generated_at": "2026-12-08T14:37:48.406989+08:00",
+  "generated_at": "2026-12-09T14:30:00.554678+08:00",
   "timezone": "Australia/Perth",
-  "target_date": "2026-12-08",
-  "reporting_window_start": "2026-12-08T00:00:00+08:00",
-  "reporting_window_end": "2026-12-08T14:30:00+08:00",
-  "audit_through": "2026-12-08T14:30:00+08:00",
-  "homepage_candidates": 4,
+  "target_date": "2026-12-09",
+  "reporting_window_start": "2026-12-09T00:00:00+08:00",
+  "reporting_window_end": "2026-12-09T14:30:00+08:00",
+  "audit_through": "2026-12-09T14:30:00+08:00",
+  "homepage_candidates": 7,
   "status": "complete",
   "stories": [
     {
-      "headline": "Rumours of Santos takeover talks between EIG and XRG declared false",
-      "standfirst": "Sources tell ENB no talks have taken place",
-      "url": "https://www.energynewsbulletin.net/operations/news-analysis/4540557/rumours-santos-takeover-talks-eig-xrg-declared-false",
-      "datePublished": "2026-12-08T13:25:35+08:00",
+      "headline": "Amplitude's Nestor-1 hits gas in both primary and secondary targets",
+      "standfirst": "Result “implies excellent reservoir quality” – well to be completed for ECSP",
+      "url": "https://www.energynewsbulletin.net/exploration/news-articles/4540616/amplitudes-nestor-hits-gas-primary-secondary-targets",
+      "datePublished": "2026-12-09T11:59:15+08:00",
       "publication_metadata_source": "published-time metadata"
     },
     {
-      "headline": "CSIRO snubs offshore wind as it plots route for lowest-cost energy transition",
-      "standfirst": "AEMO shifts focus to demand and consumer role in energy future",
-      "url": "https://www.energynewsbulletin.net/energy-transition/news-analysis/4540566/csiro-snubs-offshore-wind-plots-route-lowest-cost-energy-transition",
-      "datePublished": "2026-12-08T13:57:59+08:00",
+      "headline": "Elixir bites back at Omega, throws support behind Cottee and Nicholls",
+      "standfirst": "",
+      "url": "https://www.energynewsbulletin.net/operations/news-analysis/4540610/elixir-bites-omega-throws-support-cottee-nicholls",
+      "datePublished": "2026-12-09T11:10:16+08:00",
       "publication_metadata_source": "published-time metadata"
     },
     {
-      "headline": "Elixir leadership challenge from Omega, their biggest shareholder",
-      "standfirst": "Omega calls for Elixir chair Richard Cottee and CEO Stuart Nicholls to go over Beach farmout deal",
-      "url": "https://www.energynewsbulletin.net/operations/news-analysis/4540553/elixir-leadership-challenge-omega-biggest-shareholder",
-      "datePublished": "2026-12-08T13:08:15+08:00",
+      "headline": "Consultation opens on establishing bilateral assessments between WA and fed govts",
+      "standfirst": "Process intended to reduce complexity, duplication and project costs",
+      "url": "https://www.energynewsbulletin.net/policy/news-analysis/4540612/consultation-establishing-bilateral-assessments-wa-fed-govts",
+      "datePublished": "2026-12-09T11:35:37+08:00",
       "publication_metadata_source": "published-time metadata"
     },
     {
-      "headline": "ASX junior wrap",
-      "standfirst": "ENB's weekly look at what Australian juniors are doing",
-      "url": "https://www.energynewsbulletin.net/global/news-articles/4540554/asx-junior-wrap",
-      "datePublished": "2026-12-08T13:16:49+08:00",
+      "headline": "NOPSEMA approve Woodside's Echo Yodel decom plan",
+      "standfirst": "The approval is the latest step in the company’s decom campaign of the field",
+      "url": "https://www.energynewsbulletin.net/operations/news-articles/4540613/nopsema-approve-woodsides-echo-yodel-decom-plan",
+      "datePublished": "2026-12-09T11:40:34+08:00",
+      "publication_metadata_source": "published-time metadata"
+    },
+    {
+      "headline": "Opinion: The procurement crunch before the power crunch",
+      "standfirst": "Developers of WA & Qld's new peakers face stiff competition for both transformers & tradies",
+      "url": "https://www.energynewsbulletin.net/opinion/opinion-articles/4540601/opinion-procurement-crunch-power-crunch",
+      "datePublished": "2026-12-09T08:07:30+08:00",
+      "publication_metadata_source": "published-time metadata"
+    },
+    {
+      "headline": "Movers and shakers",
+      "standfirst": "Who's up, who's down? Who's in, who's out?",
+      "url": "https://www.energynewsbulletin.net/global/news-articles/4540603/movers-shakers",
+      "datePublished": "2026-12-09T08:36:29+08:00",
+      "publication_metadata_source": "published-time metadata"
+    },
+    {
+      "headline": "News in brief",
+      "standfirst": "",
+      "url": "https://www.energynewsbulletin.net/global/news-in-brief/4540617/news-brief",
+      "datePublished": "2026-12-09T12:01:42+08:00",
       "publication_metadata_source": "published-time metadata"
     }
   ],
