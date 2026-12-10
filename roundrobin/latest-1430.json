@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
   "collector": "legacy ENB homepage date-card parser + authoritative datePublished audit",
-  "generated_at": "2026-12-10T14:45:14.743587+08:00",
+  "generated_at": "2026-12-10T14:48:15.486374+08:00",
   "timezone": "Australia/Perth",
   "target_date": "2026-12-10",
   "reporting_window_start": "2026-12-10T00:00:00+08:00",
   "reporting_window_end": "2026-12-10T14:30:00+08:00",
   "audit_through": "2026-12-10T14:30:00+08:00",
   "homepage_candidates": 7,
-  "status": "complete",
+  "status": "incomplete",
   "stories": [
     {
       "headline": "Native title appeal overturned in win for Santos' Narrabri plans",
@@ -39,13 +39,6 @@
       "publication_metadata_source": "published-time metadata"
     },
     {
-      "headline": "WA govt launches new renewable development project guidelines",
-      "standfirst": "First off are state-wide requirements for assessing onshore wind farms throughout their life cycle",
-      "url": "https://www.energynewsbulletin.net/energy-transition/news-articles/4540675/wa-govt-launches-renewable-development-project-guidelines",
-      "datePublished": "2026-12-10T12:43:04+08:00",
-      "publication_metadata_source": "published-time metadata"
-    },
-    {
       "headline": "The Analyst's Take: The value of collaboration: Lessons learned from CSG development in Queensland",
       "standfirst": "Our regular columnists give their views of what's in the news",
       "url": "https://www.energynewsbulletin.net/opinion/opinion-articles/4540660/analysts-value-collaboration-lessons-learned-csg-development-queensland",
@@ -60,6 +53,13 @@
       "publication_metadata_source": "published-time metadata"
     }
   ],
-  "unresolved": [],
+  "unresolved": [
+    {
+      "headline": "WA govt launches new renewable development project guidelines",
+      "standfirst": "First off are state-wide requirements for assessing onshore wind farms throughout their life cycle",
+      "url": "https://www.energynewsbulletin.net/energy-transition/news-articles/4540675/wa-govt-launches-renewable-development-project-guidelines",
+      "reason": "article metadata fetch failed: HTTPError: 503 Server Error: Service Unavailable for url: https://www.energynewsbulletin.net/energy-transition/news-articles/4540675/wa-govt-launches-renewable-development-project-guidelines"
+    }
+  ],
   "excluded": []
 }
