@@ -1,62 +1,48 @@
 {
   "schema_version": 1,
   "collector": "legacy ENB homepage date-card parser + authoritative datePublished audit",
-  "generated_at": "2026-12-09T13:41:37.202367+08:00",
+  "generated_at": "2026-12-10T13:30:00.418914+08:00",
   "timezone": "Australia/Perth",
-  "target_date": "2026-12-09",
-  "reporting_window_start": "2026-12-09T00:00:00+08:00",
-  "reporting_window_end": "2026-12-09T13:30:00+08:00",
-  "audit_through": "2026-12-09T13:30:00+08:00",
-  "homepage_candidates": 7,
+  "target_date": "2026-12-10",
+  "reporting_window_start": "2026-12-10T00:00:00+08:00",
+  "reporting_window_end": "2026-12-10T13:30:00+08:00",
+  "audit_through": "2026-12-10T13:30:00+08:00",
+  "homepage_candidates": 5,
   "status": "complete",
   "stories": [
     {
-      "headline": "Amplitude's Nestor-1 hits gas in both primary and secondary targets",
-      "standfirst": "Result “implies excellent reservoir quality” – well to be completed for ECSP",
-      "url": "https://www.energynewsbulletin.net/exploration/news-articles/4540616/amplitudes-nestor-hits-gas-primary-secondary-targets",
-      "datePublished": "2026-12-09T11:59:15+08:00",
+      "headline": "Native title appeal overturned in win for Santos' Narrabri plans",
+      "standfirst": "Could the NSW project finally get off the ground?",
+      "url": "https://www.energynewsbulletin.net/operations/news-analysis/4540671/native-title-appeal-overturned-win-santos-narrabri-plans",
+      "datePublished": "2026-12-10T12:15:05+08:00",
       "publication_metadata_source": "published-time metadata"
     },
     {
-      "headline": "Elixir bites back at Omega, throws support behind Cottee and Nicholls",
-      "standfirst": "",
-      "url": "https://www.energynewsbulletin.net/operations/news-analysis/4540610/elixir-bites-omega-throws-support-cottee-nicholls",
-      "datePublished": "2026-12-09T11:10:16+08:00",
+      "headline": "With Alcoa locked in, Equus Energy to accelerate North West Shelf plans",
+      "standfirst": "Work is now underway to compile OPP for NOPSEMA",
+      "url": "https://www.energynewsbulletin.net/operations/news-analysis/4540674/alcoa-locked-equus-energy-accelerate-north-west-shelf-plans",
+      "datePublished": "2026-12-10T12:37:48+08:00",
       "publication_metadata_source": "published-time metadata"
     },
     {
-      "headline": "Consultation opens on establishing bilateral assessments between WA and fed govts",
-      "standfirst": "Process intended to reduce complexity, duplication and project costs",
-      "url": "https://www.energynewsbulletin.net/policy/news-analysis/4540612/consultation-establishing-bilateral-assessments-wa-fed-govts",
-      "datePublished": "2026-12-09T11:35:37+08:00",
+      "headline": "NSW govt awards exploration licence to Achilles Energy",
+      "standfirst": "Marks state’s first petroleum exploration licence award in over a decade",
+      "url": "https://www.energynewsbulletin.net/exploration/news-articles/4540673/nsw-govt-awards-exploration-licence-achilles-energy",
+      "datePublished": "2026-12-10T12:32:09+08:00",
       "publication_metadata_source": "published-time metadata"
     },
     {
-      "headline": "NOPSEMA approve Woodside's Echo Yodel decom plan",
-      "standfirst": "The approval is the latest step in the company’s decom campaign of the field",
-      "url": "https://www.energynewsbulletin.net/operations/news-articles/4540613/nopsema-approve-woodsides-echo-yodel-decom-plan",
-      "datePublished": "2026-12-09T11:40:34+08:00",
+      "headline": "The Analyst's Take: The value of collaboration: Lessons learned from CSG development in Queensland",
+      "standfirst": "Our regular columnists give their views of what's in the news",
+      "url": "https://www.energynewsbulletin.net/opinion/opinion-articles/4540660/analysts-value-collaboration-lessons-learned-csg-development-queensland",
+      "datePublished": "2026-12-10T09:10:06+08:00",
       "publication_metadata_source": "published-time metadata"
     },
     {
-      "headline": "Opinion: The procurement crunch before the power crunch",
-      "standfirst": "Developers of WA & Qld's new peakers face stiff competition for both transformers & tradies",
-      "url": "https://www.energynewsbulletin.net/opinion/opinion-articles/4540601/opinion-procurement-crunch-power-crunch",
-      "datePublished": "2026-12-09T08:07:30+08:00",
-      "publication_metadata_source": "published-time metadata"
-    },
-    {
-      "headline": "Movers and shakers",
-      "standfirst": "Who's up, who's down? Who's in, who's out?",
-      "url": "https://www.energynewsbulletin.net/global/news-articles/4540603/movers-shakers",
-      "datePublished": "2026-12-09T08:36:29+08:00",
-      "publication_metadata_source": "published-time metadata"
-    },
-    {
-      "headline": "News in brief",
-      "standfirst": "",
-      "url": "https://www.energynewsbulletin.net/global/news-in-brief/4540617/news-brief",
-      "datePublished": "2026-12-09T12:01:42+08:00",
+      "headline": "WA govt launches new renewable development project guidelines",
+      "standfirst": "First off are state-wide requirements for assessing onshore wind farms throughout their life cycle",
+      "url": "https://www.energynewsbulletin.net/energy-transition/news-articles/4540675/wa-govt-launches-renewable-development-project-guidelines",
+      "datePublished": "2026-12-10T12:43:04+08:00",
       "publication_metadata_source": "published-time metadata"
     }
   ],
