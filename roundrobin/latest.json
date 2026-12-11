@@ -1,60 +1,58 @@
 {
   "schema_version": 1,
   "collector": "legacy ENB homepage date-card parser + authoritative datePublished audit",
-  "generated_at": "2026-12-10T13:43:00.683384+08:00",
+  "generated_at": "2026-12-11T13:30:00.460205+08:00",
   "timezone": "Australia/Perth",
-  "target_date": "2026-12-10",
-  "reporting_window_start": "2026-12-10T00:00:00+08:00",
-  "reporting_window_end": "2026-12-10T13:30:00+08:00",
-  "audit_through": "2026-12-10T13:30:00+08:00",
+  "target_date": "2026-12-11",
+  "reporting_window_start": "2026-12-11T00:00:00+08:00",
+  "reporting_window_end": "2026-12-11T13:30:00+08:00",
+  "audit_through": "2026-12-11T13:30:00+08:00",
   "homepage_candidates": 6,
   "status": "complete",
   "stories": [
     {
-      "headline": "Native title appeal overturned in win for Santos' Narrabri plans",
-      "standfirst": "Could the NSW project finally get off the ground?",
-      "url": "https://www.energynewsbulletin.net/operations/news-analysis/4540671/native-title-appeal-overturned-win-santos-narrabri-plans",
-      "datePublished": "2026-12-10T12:15:05+08:00",
+      "headline": "Appeals against Woodside's NWS extension overturned",
+      "standfirst": "Environmentalists immediately refocus efforts on blocking Browse",
+      "url": "https://www.energynewsbulletin.net/operations/news-analysis/4540716/appeals-woodside-nws-extension-overturned",
+      "datePublished": "2026-12-11T11:24:28+08:00",
       "publication_metadata_source": "published-time metadata"
     },
     {
-      "headline": "With Alcoa locked in, Equus Energy to accelerate North West Shelf plans",
-      "standfirst": "Work is now underway to compile OPP for NOPSEMA",
-      "url": "https://www.energynewsbulletin.net/operations/news-analysis/4540674/alcoa-locked-equus-energy-accelerate-north-west-shelf-plans",
-      "datePublished": "2026-12-10T12:37:48+08:00",
+      "headline": "NOPSEMA orders Amplitude to decom Basker, Manta and Gummy by 2031",
+      "standfirst": "Comes as regulator also accept Santos' decom plan for Van Gogh Coniston Novara well",
+      "url": "https://www.energynewsbulletin.net/operations/news-analysis/4540722/nopsema-amplitude-decom-basker-manta-gummy-2031",
+      "datePublished": "2026-12-11T12:04:16+08:00",
       "publication_metadata_source": "published-time metadata"
     },
     {
-      "headline": "NSW govt awards exploration licence to Achilles Energy",
-      "standfirst": "Marks state’s first petroleum exploration licence award in over a decade",
-      "url": "https://www.energynewsbulletin.net/exploration/news-articles/4540673/nsw-govt-awards-exploration-licence-achilles-energy",
-      "datePublished": "2026-12-10T12:32:09+08:00",
+      "headline": "CIS to be extended as states and territories fail to agree on ESEM",
+      "standfirst": "Liberal leaning think tank rubbishes CIS' record",
+      "url": "https://www.energynewsbulletin.net/energy-transition/news-analysis/4540730/cis-extended-territories-fail-agree-esem",
+      "datePublished": "2026-12-11T12:46:22+08:00",
       "publication_metadata_source": "published-time metadata"
     },
     {
-      "headline": "WA govt launches new renewable development project guidelines",
-      "standfirst": "First off are state-wide requirements for assessing onshore wind farms throughout their life cycle",
-      "url": "https://www.energynewsbulletin.net/energy-transition/news-articles/4540675/wa-govt-launches-renewable-development-project-guidelines",
-      "datePublished": "2026-12-10T12:43:04+08:00",
+      "headline": "Keeping up with APAC",
+      "standfirst": "ENB's weekly look at APAC",
+      "url": "https://www.energynewsbulletin.net/global/news-articles/4540717/keeping-apac",
+      "datePublished": "2026-12-11T11:36:50+08:00",
       "publication_metadata_source": "published-time metadata"
     },
     {
-      "headline": "The Analyst's Take: The value of collaboration: Lessons learned from CSG development in Queensland",
-      "standfirst": "Our regular columnists give their views of what's in the news",
-      "url": "https://www.energynewsbulletin.net/opinion/opinion-articles/4540660/analysts-value-collaboration-lessons-learned-csg-development-queensland",
-      "datePublished": "2026-12-10T09:10:06+08:00",
+      "headline": "From the editor: seconds out...",
+      "standfirst": "A look back over the week that was",
+      "url": "https://www.energynewsbulletin.net/opinion/opinion-articles/4540721/editor-festive-spirit-giving-taking",
+      "datePublished": "2026-12-11T11:53:41+08:00",
+      "publication_metadata_source": "published-time metadata"
+    },
+    {
+      "headline": "Opinion: Why prioritising upfront costs is backfi ring on Australia's clean energy rollout",
+      "standfirst": "Deferring early engagement might protect budgets in the short term, but it's driving costly blowouts",
+      "url": "https://www.energynewsbulletin.net/opinion/opinion-articles/4540714/opinion-prioritising-upfront-costs-backfi-ring-australias-clean-energy-rollout",
+      "datePublished": "2026-12-11T11:05:35+08:00",
       "publication_metadata_source": "published-time metadata"
     }
   ],
   "unresolved": [],
-  "excluded": [
-    {
-      "headline": "NSW energy tenders break wind, solar and storage volume records",
-      "standfirst": "Tender 8 awarded LTESAs to 16 generation projects; Tender 9 awarded 6",
-      "url": "https://www.energynewsbulletin.net/energy-transition/news-articles/4540678/nsw-energy-tenders-break-wind-solar-storage-volume-records",
-      "datePublished": "2026-12-10T13:37:09+08:00",
-      "publication_metadata_source": "published-time metadata",
-      "reason": "original publication time is after this collector run/cutoff"
-    }
-  ]
+  "excluded": []
 }
