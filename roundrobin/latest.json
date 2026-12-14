@@ -1,58 +1,60 @@
 {
   "schema_version": 1,
   "collector": "legacy ENB homepage date-card parser + authoritative datePublished audit",
-  "generated_at": "2026-12-11T13:41:11.151138+08:00",
+  "generated_at": "2026-12-14T13:30:01.192998+08:00",
   "timezone": "Australia/Perth",
-  "target_date": "2026-12-11",
-  "reporting_window_start": "2026-12-11T00:00:00+08:00",
-  "reporting_window_end": "2026-12-11T13:30:00+08:00",
-  "audit_through": "2026-12-11T13:30:00+08:00",
+  "target_date": "2026-12-14",
+  "reporting_window_start": "2026-12-14T00:00:00+08:00",
+  "reporting_window_end": "2026-12-14T13:30:00+08:00",
+  "audit_through": "2026-12-14T13:30:00+08:00",
   "homepage_candidates": 6,
   "status": "complete",
   "stories": [
     {
-      "headline": "Appeals against Woodside's NWS extension overturned",
-      "standfirst": "Environmentalists immediately refocus efforts on blocking Browse",
-      "url": "https://www.energynewsbulletin.net/operations/news-analysis/4540716/appeals-woodside-nws-extension-overturned",
-      "datePublished": "2026-12-11T11:24:28+08:00",
+      "headline": "APA's $1.2bn capital raise to help but 8 gas turbines",
+      "standfirst": "Talks progressing with customers over 12 potential sites",
+      "url": "https://www.energynewsbulletin.net/operations/news-analysis/4540776/apas-usd12bn-capital-raise-help-gas-turbines",
+      "datePublished": "2026-12-14T11:27:36+08:00",
       "publication_metadata_source": "published-time metadata"
     },
     {
-      "headline": "NOPSEMA orders Amplitude to decom Basker, Manta and Gummy by 2031",
-      "standfirst": "Comes as regulator also accept Santos' decom plan for Van Gogh Coniston Novara well",
-      "url": "https://www.energynewsbulletin.net/operations/news-analysis/4540722/nopsema-amplitude-decom-basker-manta-gummy-2031",
-      "datePublished": "2026-12-11T12:04:16+08:00",
+      "headline": "NSW far west exploration open for applications",
+      "standfirst": "",
+      "url": "https://www.energynewsbulletin.net/exploration/news-analysis/4540781/nsw-west-exploration-open-applications",
+      "datePublished": "2026-12-14T12:29:16+08:00",
       "publication_metadata_source": "published-time metadata"
     },
     {
-      "headline": "CIS to be extended as states and territories fail to agree on ESEM",
-      "standfirst": "Liberal leaning think tank rubbishes CIS' record",
-      "url": "https://www.energynewsbulletin.net/energy-transition/news-analysis/4540730/cis-extended-territories-fail-agree-esem",
-      "datePublished": "2026-12-11T12:46:22+08:00",
+      "headline": "NOPSEMA to study psychosocial health of offshore workforce",
+      "standfirst": "Workers invited to take part in anonymous and voluntary survey",
+      "url": "https://www.energynewsbulletin.net/operations/news-articles/4540774/nopsema-study-psychosocial-health-offshore-workforce",
+      "datePublished": "2026-12-14T11:19:26+08:00",
       "publication_metadata_source": "published-time metadata"
     },
     {
-      "headline": "Keeping up with APAC",
-      "standfirst": "ENB's weekly look at APAC",
-      "url": "https://www.energynewsbulletin.net/global/news-articles/4540717/keeping-apac",
-      "datePublished": "2026-12-11T11:36:50+08:00",
+      "headline": "Plug-in solar and battery devices to come to market \"as soon as possible\"",
+      "standfirst": "But Bowen warns it won't be an overnight rollout",
+      "url": "https://www.energynewsbulletin.net/energy-transition/news-analysis/4540773/plug-solar-battery-devices-market-soon",
+      "datePublished": "2026-12-14T11:02:04+08:00",
       "publication_metadata_source": "published-time metadata"
     },
     {
-      "headline": "From the editor: seconds out...",
-      "standfirst": "A look back over the week that was",
-      "url": "https://www.energynewsbulletin.net/opinion/opinion-articles/4540721/editor-festive-spirit-giving-taking",
-      "datePublished": "2026-12-11T11:53:41+08:00",
-      "publication_metadata_source": "published-time metadata"
-    },
-    {
-      "headline": "Opinion: Why prioritising upfront costs is backfi ring on Australia's clean energy rollout",
-      "standfirst": "Deferring early engagement might protect budgets in the short term, but it's driving costly blowouts",
-      "url": "https://www.energynewsbulletin.net/opinion/opinion-articles/4540714/opinion-prioritising-upfront-costs-backfi-ring-australias-clean-energy-rollout",
-      "datePublished": "2026-12-11T11:05:35+08:00",
+      "headline": "Slugcatcher: Missiles and drones will drive oil in 2027, says Rystad",
+      "standfirst": "A reminder that war remains a significant risk to oil and gas supply",
+      "url": "https://www.energynewsbulletin.net/operations/opinion-articles/4540766/slugcatcher-missiles-drones-drive-oil-2027-rystad",
+      "datePublished": "2026-12-14T09:17:24+08:00",
       "publication_metadata_source": "published-time metadata"
     }
   ],
   "unresolved": [],
-  "excluded": []
+  "excluded": [
+    {
+      "headline": "Australia's monthly O&G production",
+      "standfirst": "Monthly statistics on Australia's oil and gas production and usage",
+      "url": "https://www.energynewsbulletin.net/operations/news-analysis/4346600/australias-monthly-production-consumption",
+      "datePublished": "2026-10-16T10:16:54+08:00",
+      "publication_metadata_source": "published-time metadata",
+      "reason": "original publication date is not today in Australia/Perth"
+    }
+  ]
 }
