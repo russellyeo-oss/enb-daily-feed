@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
   "collector": "legacy ENB homepage date-card parser + authoritative datePublished audit",
-  "generated_at": "2026-12-14T14:30:00.553063+08:00",
+  "generated_at": "2026-12-14T14:56:41.563224+08:00",
   "timezone": "Australia/Perth",
   "target_date": "2026-12-14",
   "reporting_window_start": "2026-12-14T00:00:00+08:00",
   "reporting_window_end": "2026-12-14T14:30:00+08:00",
   "audit_through": "2026-12-14T14:30:00+08:00",
-  "homepage_candidates": 6,
+  "homepage_candidates": 7,
   "status": "complete",
   "stories": [
     {
@@ -55,6 +55,14 @@
       "datePublished": "2026-10-16T10:16:54+08:00",
       "publication_metadata_source": "published-time metadata",
       "reason": "original publication date is not today in Australia/Perth"
+    },
+    {
+      "headline": "News in brief",
+      "standfirst": "",
+      "url": "https://www.energynewsbulletin.net/global/news-in-brief/4540790/news-brief",
+      "datePublished": "2026-12-14T14:34:02+08:00",
+      "publication_metadata_source": "published-time metadata",
+      "reason": "original publication time is after this collector run/cutoff"
     }
   ]
 }
