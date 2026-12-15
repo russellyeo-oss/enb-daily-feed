@@ -1,60 +1,58 @@
 {
   "schema_version": 1,
   "collector": "legacy ENB homepage date-card parser + authoritative datePublished audit",
-  "generated_at": "2026-12-14T13:36:18.898754+08:00",
+  "generated_at": "2026-12-15T13:30:00.775285+08:00",
   "timezone": "Australia/Perth",
-  "target_date": "2026-12-14",
-  "reporting_window_start": "2026-12-14T00:00:00+08:00",
-  "reporting_window_end": "2026-12-14T13:30:00+08:00",
-  "audit_through": "2026-12-14T13:30:00+08:00",
+  "target_date": "2026-12-15",
+  "reporting_window_start": "2026-12-15T00:00:00+08:00",
+  "reporting_window_end": "2026-12-15T13:30:00+08:00",
+  "audit_through": "2026-12-15T13:30:00+08:00",
   "homepage_candidates": 6,
   "status": "complete",
   "stories": [
     {
-      "headline": "APA's $1.2bn capital raise to help but 8 gas turbines",
-      "standfirst": "Talks progressing with customers over 12 potential sites",
-      "url": "https://www.energynewsbulletin.net/operations/news-analysis/4540776/apas-usd12bn-capital-raise-help-gas-turbines",
-      "datePublished": "2026-12-14T11:27:36+08:00",
+      "headline": "Cliff Head decom to be paid for with taxpayer money and recouped later through Northern Endeavour-style levy",
+      "standfirst": "Comes as trail of liabilities revealed in wake of GB Energy collapse",
+      "url": "https://www.energynewsbulletin.net/operations/news-analysis/4540838/taxpayer-funds-raided-support-cliff-head-decom-recouped",
+      "datePublished": "2026-12-15T12:31:27+08:00",
       "publication_metadata_source": "published-time metadata"
     },
     {
-      "headline": "NSW far west exploration open for applications",
-      "standfirst": "",
-      "url": "https://www.energynewsbulletin.net/exploration/news-analysis/4540781/nsw-west-exploration-open-applications",
-      "datePublished": "2026-12-14T12:29:16+08:00",
+      "headline": "Omega says it's about corporate governance; Elixir says it's about control",
+      "standfirst": "Claim and counter claim, as stoush rumbles on",
+      "url": "https://www.energynewsbulletin.net/operations/news-analysis/4540835/omega-about-corporate-governance-elixir-about-control",
+      "datePublished": "2026-12-15T12:17:06+08:00",
       "publication_metadata_source": "published-time metadata"
     },
     {
-      "headline": "NOPSEMA to study psychosocial health of offshore workforce",
-      "standfirst": "Workers invited to take part in anonymous and voluntary survey",
-      "url": "https://www.energynewsbulletin.net/operations/news-articles/4540774/nopsema-study-psychosocial-health-offshore-workforce",
-      "datePublished": "2026-12-14T11:19:26+08:00",
+      "headline": "Finder contracts AGR for 2027 Kuda Tasi and Jahal drilling program",
+      "standfirst": "Hakuryu-5 semi-submersible MODU to be set to work in Q4",
+      "url": "https://www.energynewsbulletin.net/operations/news-articles/4540820/finder-contracts-agr-2027-kuda-tasi-jahal-drilling-program",
+      "datePublished": "2026-12-15T09:25:30+08:00",
       "publication_metadata_source": "published-time metadata"
     },
     {
-      "headline": "Plug-in solar and battery devices to come to market \"as soon as possible\"",
-      "standfirst": "But Bowen warns it won't be an overnight rollout",
-      "url": "https://www.energynewsbulletin.net/energy-transition/news-analysis/4540773/plug-solar-battery-devices-market-soon",
-      "datePublished": "2026-12-14T11:02:04+08:00",
+      "headline": "Australian Vanadium picked to deliver WA's Kalgoorlie VBESS",
+      "standfirst": "Meanwhile, WA runs the rule over data centre proposals",
+      "url": "https://www.energynewsbulletin.net/energy-transition/news-articles/4540839/australian-vanadium-picked-deliver-kalgoorlie-vbess",
+      "datePublished": "2026-12-15T12:38:50+08:00",
       "publication_metadata_source": "published-time metadata"
     },
     {
-      "headline": "Slugcatcher: Missiles and drones will drive oil in 2027, says Rystad",
-      "standfirst": "A reminder that war remains a significant risk to oil and gas supply",
-      "url": "https://www.energynewsbulletin.net/operations/opinion-articles/4540766/slugcatcher-missiles-drones-drive-oil-2027-rystad",
-      "datePublished": "2026-12-14T09:17:24+08:00",
+      "headline": "Regulatory and commercial reforms needed to drive wires and poles",
+      "standfirst": "Calls for more competition, further consequences for poor delivery",
+      "url": "https://www.energynewsbulletin.net/energy-transition/news-analysis/4540831/regulatory-commercial-reforms-drive-wires-poles",
+      "datePublished": "2026-12-15T11:58:36+08:00",
+      "publication_metadata_source": "published-time metadata"
+    },
+    {
+      "headline": "ASX junior wrap",
+      "standfirst": "ENB's weekly look at what Australian juniors are doing",
+      "url": "https://www.energynewsbulletin.net/global/news-articles/4540819/asx-junior-wrap",
+      "datePublished": "2026-12-15T09:05:48+08:00",
       "publication_metadata_source": "published-time metadata"
     }
   ],
   "unresolved": [],
-  "excluded": [
-    {
-      "headline": "Australia's monthly O&G production",
-      "standfirst": "Monthly statistics on Australia's oil and gas production and usage",
-      "url": "https://www.energynewsbulletin.net/operations/news-analysis/4346600/australias-monthly-production-consumption",
-      "datePublished": "2026-10-16T10:16:54+08:00",
-      "publication_metadata_source": "published-time metadata",
-      "reason": "original publication date is not today in Australia/Perth"
-    }
-  ]
+  "excluded": []
 }
