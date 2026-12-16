@@ -1,76 +1,62 @@
 {
   "schema_version": 1,
   "collector": "legacy ENB homepage date-card parser + authoritative datePublished audit",
-  "generated_at": "2026-12-15T14:48:36.688455+08:00",
+  "generated_at": "2026-12-16T14:30:00.149555+08:00",
   "timezone": "Australia/Perth",
-  "target_date": "2026-12-15",
-  "reporting_window_start": "2026-12-15T00:00:00+08:00",
-  "reporting_window_end": "2026-12-15T14:30:00+08:00",
-  "audit_through": "2026-12-15T14:30:00+08:00",
-  "homepage_candidates": 9,
+  "target_date": "2026-12-16",
+  "reporting_window_start": "2026-12-16T00:00:00+08:00",
+  "reporting_window_end": "2026-12-16T14:30:00+08:00",
+  "audit_through": "2026-12-16T14:30:00+08:00",
+  "homepage_candidates": 7,
   "status": "complete",
   "stories": [
     {
-      "headline": "Papua LNG FID to be announced on Thurs",
-      "standfirst": "PNG PM steals announcement thunder from Exxon-Total-Santos-ENEOS-Kumul-MRDC JV",
-      "url": "https://www.energynewsbulletin.net/operations/news-analysis/4540847/papua-lng-fid-announced-thurs",
-      "datePublished": "2026-12-15T14:16:24+08:00",
+      "headline": "Meg O'Neill backs Browse as source of post-2030 BP growth",
+      "standfirst": "",
+      "url": "https://www.energynewsbulletin.net/operations/news-analysis/4540896/meg-oneill-backs-browse-source-post-2030-bp-growth",
+      "datePublished": "2026-12-16T11:56:31+08:00",
       "publication_metadata_source": "published-time metadata"
     },
     {
-      "headline": "Cliff Head decom to be paid for with taxpayer money and recouped later through Northern Endeavour-style levy",
-      "standfirst": "Comes as trail of liabilities revealed in wake of GB Energy collapse",
-      "url": "https://www.energynewsbulletin.net/operations/news-analysis/4540838/taxpayer-funds-raided-support-cliff-head-decom-recouped",
-      "datePublished": "2026-12-15T12:31:27+08:00",
+      "headline": "Drilling savings allow Amplitude to cut 2027 capex forecast",
+      "standfirst": "Comes as industry veteran Grant King unveiled as new chair",
+      "url": "https://www.energynewsbulletin.net/operations/news-analysis/4540900/drilling-savings-allow-amplitude-cut-2027-capex-forecast",
+      "datePublished": "2026-12-16T13:01:11+08:00",
       "publication_metadata_source": "published-time metadata"
     },
     {
-      "headline": "Omega says it's about corporate governance; Elixir says it's about control",
-      "standfirst": "Claim and counter claim, as stoush rumbles on",
-      "url": "https://www.energynewsbulletin.net/operations/news-analysis/4540835/omega-about-corporate-governance-elixir-about-control",
-      "datePublished": "2026-12-15T12:17:06+08:00",
+      "headline": "Squadron axes third wind farm project in 2026",
+      "standfirst": "1.3 GW Pikedale wind farm dropped due to not currently meet the \"economic threshold required\"",
+      "url": "https://www.energynewsbulletin.net/energy-transition/news-articles/4540894/squadron-axes-wind-farm-project-2026",
+      "datePublished": "2026-12-16T11:59:02+08:00",
       "publication_metadata_source": "published-time metadata"
     },
     {
-      "headline": "Doctors call for NT govt to expedite air quality monitoring roll out",
-      "standfirst": "Comes after Ichthys catches headlines for sparing use of its acid gas incinerators since 2019",
-      "url": "https://www.energynewsbulletin.net/operations/news-analysis/4540846/doctors-nt-govt-expedite-air-quality-monitoring-roll",
-      "datePublished": "2026-12-15T14:23:15+08:00",
+      "headline": "WA's biggest wind farm now fully operational",
+      "standfirst": "Warradarge can generate 283 MW of energy - enough to power about 164,000 WA homes each year",
+      "url": "https://www.energynewsbulletin.net/energy-transition/news-analysis/4540892/biggest-wind-farm-operational",
+      "datePublished": "2026-12-16T11:37:35+08:00",
       "publication_metadata_source": "published-time metadata"
     },
     {
-      "headline": "Finder contracts AGR for 2027 Kuda Tasi and Jahal drilling program",
-      "standfirst": "Hakuryu-5 semi-submersible MODU to be set to work in Q4",
-      "url": "https://www.energynewsbulletin.net/operations/news-articles/4540820/finder-contracts-agr-2027-kuda-tasi-jahal-drilling-program",
-      "datePublished": "2026-12-15T09:25:30+08:00",
+      "headline": "ARENA launches low carbon liquid fuels program",
+      "standfirst": "EOI applications close 31 March 2027",
+      "url": "https://www.energynewsbulletin.net/energy-transition/news-articles/4540890/arena-launches-low-carbon-liquid-fuels-program",
+      "datePublished": "2026-12-16T11:43:46+08:00",
       "publication_metadata_source": "published-time metadata"
     },
     {
-      "headline": "Australian Vanadium picked to deliver WA's Kalgoorlie VBESS",
-      "standfirst": "Meanwhile, WA runs the rule over data centre proposals",
-      "url": "https://www.energynewsbulletin.net/energy-transition/news-articles/4540839/australian-vanadium-picked-deliver-kalgoorlie-vbess",
-      "datePublished": "2026-12-15T12:38:50+08:00",
-      "publication_metadata_source": "published-time metadata"
-    },
-    {
-      "headline": "Regulatory and commercial reforms needed to drive wires and poles",
-      "standfirst": "Calls for more competition, further consequences for poor delivery",
-      "url": "https://www.energynewsbulletin.net/energy-transition/news-analysis/4540831/regulatory-commercial-reforms-drive-wires-poles",
-      "datePublished": "2026-12-15T11:58:36+08:00",
-      "publication_metadata_source": "published-time metadata"
-    },
-    {
-      "headline": "ASX junior wrap",
-      "standfirst": "ENB's weekly look at what Australian juniors are doing",
-      "url": "https://www.energynewsbulletin.net/global/news-articles/4540819/asx-junior-wrap",
-      "datePublished": "2026-12-15T09:05:48+08:00",
+      "headline": "Movers and shakers",
+      "standfirst": "Who's up, who's down? Who's in, who's out?",
+      "url": "https://www.energynewsbulletin.net/global/news-articles/4540882/movers-shakers",
+      "datePublished": "2026-12-16T10:25:30+08:00",
       "publication_metadata_source": "published-time metadata"
     },
     {
       "headline": "News in brief",
       "standfirst": "",
-      "url": "https://www.energynewsbulletin.net/global/news-in-brief/4540845/news-brief",
-      "datePublished": "2026-12-15T13:49:22+08:00",
+      "url": "https://www.energynewsbulletin.net/global/news-in-brief/4540903/news-brief",
+      "datePublished": "2026-12-16T13:21:38+08:00",
       "publication_metadata_source": "published-time metadata"
     }
   ],
