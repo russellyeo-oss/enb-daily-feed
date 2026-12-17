@@ -1,62 +1,55 @@
 {
   "schema_version": 1,
   "collector": "legacy ENB homepage date-card parser + authoritative datePublished audit",
-  "generated_at": "2026-12-16T14:42:04.193599+08:00",
+  "generated_at": "2026-12-17T14:30:00.869003+08:00",
   "timezone": "Australia/Perth",
-  "target_date": "2026-12-16",
-  "reporting_window_start": "2026-12-16T00:00:00+08:00",
-  "reporting_window_end": "2026-12-16T14:30:00+08:00",
-  "audit_through": "2026-12-16T14:30:00+08:00",
-  "homepage_candidates": 7,
+  "target_date": "2026-12-17",
+  "reporting_window_start": "2026-12-17T00:00:00+08:00",
+  "reporting_window_end": "2026-12-17T14:30:00+08:00",
+  "audit_through": "2026-12-17T14:30:00+08:00",
+  "homepage_candidates": 6,
   "status": "complete",
   "stories": [
     {
-      "headline": "Meg O'Neill backs Browse as source of post-2030 BP growth",
-      "standfirst": "",
-      "url": "https://www.energynewsbulletin.net/operations/news-analysis/4540896/meg-oneill-backs-browse-source-post-2030-bp-growth",
-      "datePublished": "2026-12-16T11:56:31+08:00",
+      "headline": "Santos and JV partners reach FID on Papua LNG",
+      "standfirst": "But is it a good deal for the PNG taxman?",
+      "url": "https://www.energynewsbulletin.net/operations/news-analysis/4540954/santos-jv-partners-reach-fid-papua-lng",
+      "datePublished": "2026-12-17T11:53:13+08:00",
       "publication_metadata_source": "published-time metadata"
     },
     {
-      "headline": "Drilling savings allow Amplitude to cut 2027 capex forecast",
-      "standfirst": "Comes as industry veteran Grant King unveiled as new chair",
-      "url": "https://www.energynewsbulletin.net/operations/news-analysis/4540900/drilling-savings-allow-amplitude-cut-2027-capex-forecast",
-      "datePublished": "2026-12-16T13:01:11+08:00",
+      "headline": "McDermott completes Harriet Alpha decom, 40 years after helping install it",
+      "standfirst": "Woodside unveils new Milinykura vessel for Scarborough",
+      "url": "https://www.energynewsbulletin.net/operations/news-articles/4540958/mcdermott-completes-harriet-alpha-decom-helping-install",
+      "datePublished": "2026-12-17T13:43:48+08:00",
       "publication_metadata_source": "published-time metadata"
     },
     {
-      "headline": "Squadron axes third wind farm project in 2026",
-      "standfirst": "1.3 GW Pikedale wind farm dropped due to not currently meet the \"economic threshold required\"",
-      "url": "https://www.energynewsbulletin.net/energy-transition/news-articles/4540894/squadron-axes-wind-farm-project-2026",
-      "datePublished": "2026-12-16T11:59:02+08:00",
+      "headline": "SafeWork NSW starts criminal proceedings against Ausgrid over 2024 lineworker's death",
+      "standfirst": "Ausgrid pleads not guilty; facing fine of up to $2m",
+      "url": "https://www.energynewsbulletin.net/energy-transition/news-analysis/4540951/safework-nsw-starts-criminal-proceedings-ausgrid-2024-lineworkers-death",
+      "datePublished": "2026-12-17T11:43:13+08:00",
       "publication_metadata_source": "published-time metadata"
     },
     {
-      "headline": "WA's biggest wind farm now fully operational",
-      "standfirst": "Warradarge can generate 283 MW of energy - enough to power about 164,000 WA homes each year",
-      "url": "https://www.energynewsbulletin.net/energy-transition/news-analysis/4540892/biggest-wind-farm-operational",
-      "datePublished": "2026-12-16T11:37:35+08:00",
+      "headline": "AEMO puts WA's predicted gas shortages back to 2038",
+      "standfirst": "So, is there a need for new gas like Browse?",
+      "url": "https://www.energynewsbulletin.net/operations/news-analysis/4540956/aemo-predicted-gas-shortages-2038",
+      "datePublished": "2026-12-17T13:46:03+08:00",
       "publication_metadata_source": "published-time metadata"
     },
     {
-      "headline": "ARENA launches low carbon liquid fuels program",
-      "standfirst": "EOI applications close 31 March 2027",
-      "url": "https://www.energynewsbulletin.net/energy-transition/news-articles/4540890/arena-launches-low-carbon-liquid-fuels-program",
-      "datePublished": "2026-12-16T11:43:46+08:00",
-      "publication_metadata_source": "published-time metadata"
-    },
-    {
-      "headline": "Movers and shakers",
-      "standfirst": "Who's up, who's down? Who's in, who's out?",
-      "url": "https://www.energynewsbulletin.net/global/news-articles/4540882/movers-shakers",
-      "datePublished": "2026-12-16T10:25:30+08:00",
+      "headline": "The Analyst's Take: Time to pump the breaks on gas and diesel giveaways",
+      "standfirst": "Our regular columnists give their views of what's in the news",
+      "url": "https://www.energynewsbulletin.net/opinion/opinion-articles/4540942/analysts-pump-breaks-gas-diesel-giveaways",
+      "datePublished": "2026-12-17T08:49:12+08:00",
       "publication_metadata_source": "published-time metadata"
     },
     {
       "headline": "News in brief",
       "standfirst": "",
-      "url": "https://www.energynewsbulletin.net/global/news-in-brief/4540903/news-brief",
-      "datePublished": "2026-12-16T13:21:38+08:00",
+      "url": "https://www.energynewsbulletin.net/global/news-in-brief/4540948/news-brief",
+      "datePublished": "2026-12-17T11:35:17+08:00",
       "publication_metadata_source": "published-time metadata"
     }
   ],
