@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "collector": "legacy ENB homepage date-card parser + authoritative datePublished audit",
-  "generated_at": "2026-12-17T13:30:08.880059+08:00",
+  "generated_at": "2026-12-17T13:36:43.269699+08:00",
   "timezone": "Australia/Perth",
   "target_date": "2026-12-17",
   "reporting_window_start": "2026-12-17T00:00:00+08:00",
