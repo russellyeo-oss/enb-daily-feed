@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
   "collector": "legacy ENB homepage date-card parser + authoritative datePublished audit",
-  "generated_at": "2026-12-21T14:30:01.240889+08:00",
+  "generated_at": "2026-12-21T14:44:14.481182+08:00",
   "timezone": "Australia/Perth",
   "target_date": "2026-12-21",
   "reporting_window_start": "2026-12-21T00:00:00+08:00",
   "reporting_window_end": "2026-12-21T14:30:00+08:00",
   "audit_through": "2026-12-21T14:30:00+08:00",
-  "homepage_candidates": 5,
-  "status": "incomplete",
+  "homepage_candidates": 6,
+  "status": "complete",
   "stories": [
     {
       "headline": "Govt revises up LNG export and earnings forecast for FY26-27",
@@ -32,6 +32,13 @@
       "publication_metadata_source": "published-time metadata"
     },
     {
+      "headline": "Slugcatcher: Kwinana hydrogen flop helps reshape BP",
+      "standfirst": "O’Neill done playing renewable games, requires 15% return on capital",
+      "url": "https://www.energynewsbulletin.net/opinion/opinion-articles/4541057/slugcatcher-kwinana-hydrogen-flop-helps-reshape-bp",
+      "datePublished": "2026-12-21T09:55:52+08:00",
+      "publication_metadata_source": "published-time metadata"
+    },
+    {
       "headline": "What got you clicking on LinkedIn this year?",
       "standfirst": "It’s our main shopwindow – what got your noses pressed to the glass?",
       "url": "https://www.energynewsbulletin.net/operations/news-articles/4541072/clicking-linkedin",
@@ -39,13 +46,15 @@
       "publication_metadata_source": "published-time metadata"
     }
   ],
-  "unresolved": [
+  "unresolved": [],
+  "excluded": [
     {
-      "headline": "Slugcatcher: Kwinana hydrogen flop helps reshape BP",
-      "standfirst": "O’Neill done playing renewable games, requires 15% return on capital",
-      "url": "https://www.energynewsbulletin.net/opinion/opinion-articles/4541057/slugcatcher-kwinana-hydrogen-flop-helps-reshape-bp",
-      "reason": "article metadata fetch failed: HTTPError: 503 Server Error: Service Unavailable for url: https://www.energynewsbulletin.net/opinion/opinion-articles/4541057/slugcatcher-kwinana-hydrogen-flop-helps-reshape-bp"
+      "headline": "News in brief",
+      "standfirst": "",
+      "url": "https://www.energynewsbulletin.net/global/news-in-brief/4541075/news-brief",
+      "datePublished": "2026-12-21T14:34:50+08:00",
+      "publication_metadata_source": "published-time metadata",
+      "reason": "original publication time is after this collector run/cutoff"
     }
-  ],
-  "excluded": []
+  ]
 }
