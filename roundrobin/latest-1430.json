@@ -1,67 +1,51 @@
 {
   "schema_version": 1,
   "collector": "legacy ENB homepage date-card parser + authoritative datePublished audit",
-  "generated_at": "2026-12-18T14:43:41.503096+08:00",
+  "generated_at": "2026-12-21T14:30:01.240889+08:00",
   "timezone": "Australia/Perth",
-  "target_date": "2026-12-18",
-  "reporting_window_start": "2026-12-18T00:00:00+08:00",
-  "reporting_window_end": "2026-12-18T14:30:00+08:00",
-  "audit_through": "2026-12-18T14:30:00+08:00",
-  "homepage_candidates": 7,
-  "status": "complete",
+  "target_date": "2026-12-21",
+  "reporting_window_start": "2026-12-21T00:00:00+08:00",
+  "reporting_window_end": "2026-12-21T14:30:00+08:00",
+  "audit_through": "2026-12-21T14:30:00+08:00",
+  "homepage_candidates": 5,
+  "status": "incomplete",
   "stories": [
     {
-      "headline": "Woodside pushes for Pluto infill",
-      "standfirst": "Comes after yesterday’s eyebrow-raising DSOO",
-      "url": "https://www.energynewsbulletin.net/operations/news-articles/4541014/woodside-pushes-pluto-infill",
-      "datePublished": "2026-12-18T12:08:58+08:00",
+      "headline": "Govt revises up LNG export and earnings forecast for FY26-27",
+      "standfirst": "Also forecasts a 40% drop in export volumes by 2031",
+      "url": "https://www.energynewsbulletin.net/data/news-analysis/4541062/govt-revises-lng-export-earnings-forecast-fy26-27",
+      "datePublished": "2026-12-21T11:08:07+08:00",
       "publication_metadata_source": "published-time metadata"
     },
     {
-      "headline": "Victoria's energy sector starts to feel the impact of the change of govt",
-      "standfirst": "Anti-renewable protest fines dropped; Green party shadow cabinet sworn in",
-      "url": "https://www.energynewsbulletin.net/energy-transition/news-analysis/4541013/victorias-energy-sector-starts-feel-impact-change-govt",
-      "datePublished": "2026-12-18T12:08:07+08:00",
+      "headline": "Omega accuses Elixir of share shenanigans to influence forthcoming leadership vote",
+      "standfirst": "Govt's Takeovers Panel enters stage left",
+      "url": "https://www.energynewsbulletin.net/data/news-analysis/4541073/omega-accuses-elixir-share-shenanigans-influence-forthcoming-leadership-vote",
+      "datePublished": "2026-12-21T13:47:23+08:00",
       "publication_metadata_source": "published-time metadata"
     },
     {
-      "headline": "Another New England REZ project bites the dust",
-      "standfirst": "Fifth to withdraw, some question the dedicated zone’s viability",
-      "url": "https://www.energynewsbulletin.net/energy-transition/news-articles/4541016/england-rez-project-bites-dust",
-      "datePublished": "2026-12-18T12:42:40+08:00",
+      "headline": "Kidston becoming a government-backed funding blackhole?",
+      "standfirst": "The delayed pumped hydro may be following Snowy 2.0’s path",
+      "url": "https://www.energynewsbulletin.net/energy-transition/news-articles/4541068/kidston-government-backed-funding-blackhole",
+      "datePublished": "2026-12-21T12:55:53+08:00",
       "publication_metadata_source": "published-time metadata"
     },
     {
-      "headline": "How has installed capacity and renewable generation grown through 2026?",
-      "standfirst": "And which were the country's best performing renewable facilities?",
-      "url": "https://www.energynewsbulletin.net/energy-transition/news-analysis/4541007/installed-capacity-renewable-generation-grown-2026",
-      "datePublished": "2026-12-18T12:04:08+08:00",
-      "publication_metadata_source": "published-time metadata"
-    },
-    {
-      "headline": "Lack of industry support for domestic gas reservation scheme",
-      "standfirst": "ENB's latest Future of Energy report captures industry sentiment over the contentious policy",
-      "url": "https://www.energynewsbulletin.net/data/research-articles/4540943/lack-industry-support-domestic-gas-reservation-scheme",
-      "datePublished": "2026-12-18T09:13:43+08:00",
-      "publication_metadata_source": "published-time metadata"
-    },
-    {
-      "headline": "Keeping up with APAC",
-      "standfirst": "ENB's weekly look at APAC",
-      "url": "https://www.energynewsbulletin.net/global/news-articles/4541002/keeping-apac",
-      "datePublished": "2026-12-18T09:45:12+08:00",
+      "headline": "What got you clicking on LinkedIn this year?",
+      "standfirst": "It’s our main shopwindow – what got your noses pressed to the glass?",
+      "url": "https://www.energynewsbulletin.net/operations/news-articles/4541072/clicking-linkedin",
+      "datePublished": "2026-12-21T14:03:30+08:00",
       "publication_metadata_source": "published-time metadata"
     }
   ],
-  "unresolved": [],
-  "excluded": [
+  "unresolved": [
     {
-      "headline": "News in brief",
-      "standfirst": "",
-      "url": "https://www.energynewsbulletin.net/global/news-in-brief/4541024/news-brief",
-      "datePublished": "2026-12-18T14:30:25+08:00",
-      "publication_metadata_source": "published-time metadata",
-      "reason": "original publication time is after this collector run/cutoff"
+      "headline": "Slugcatcher: Kwinana hydrogen flop helps reshape BP",
+      "standfirst": "O’Neill done playing renewable games, requires 15% return on capital",
+      "url": "https://www.energynewsbulletin.net/opinion/opinion-articles/4541057/slugcatcher-kwinana-hydrogen-flop-helps-reshape-bp",
+      "reason": "article metadata fetch failed: HTTPError: 503 Server Error: Service Unavailable for url: https://www.energynewsbulletin.net/opinion/opinion-articles/4541057/slugcatcher-kwinana-hydrogen-flop-helps-reshape-bp"
     }
-  ]
+  ],
+  "excluded": []
 }
