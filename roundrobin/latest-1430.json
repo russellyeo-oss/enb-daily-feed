@@ -1,60 +1,44 @@
 {
   "schema_version": 1,
   "collector": "legacy ENB homepage date-card parser + authoritative datePublished audit",
-  "generated_at": "2026-12-21T14:46:21.277543+08:00",
+  "generated_at": "2026-12-22T14:30:00.708923+08:00",
   "timezone": "Australia/Perth",
-  "target_date": "2026-12-21",
-  "reporting_window_start": "2026-12-21T00:00:00+08:00",
-  "reporting_window_end": "2026-12-21T14:30:00+08:00",
-  "audit_through": "2026-12-21T14:30:00+08:00",
-  "homepage_candidates": 6,
+  "target_date": "2026-12-22",
+  "reporting_window_start": "2026-12-22T00:00:00+08:00",
+  "reporting_window_end": "2026-12-22T14:30:00+08:00",
+  "audit_through": "2026-12-22T14:30:00+08:00",
+  "homepage_candidates": 4,
   "status": "complete",
   "stories": [
     {
-      "headline": "Govt revises up LNG export and earnings forecast for FY26-27",
-      "standfirst": "Also forecasts a 40% drop in export volumes by 2031",
-      "url": "https://www.energynewsbulletin.net/data/news-analysis/4541062/govt-revises-lng-export-earnings-forecast-fy26-27",
-      "datePublished": "2026-12-21T11:08:07+08:00",
+      "headline": "NOPSEMA watching Cliff head finances since 2022 but DCCEEW only made aware this year",
+      "standfirst": "But is the post-Northern Endeavour trailing liabilities legislation up to the task?",
+      "url": "https://www.energynewsbulletin.net/operations/news-analysis/4541111/nopsema-watching-cliff-head-finances-2022-dcceew-aware",
+      "datePublished": "2026-12-22T11:14:10+08:00",
       "publication_metadata_source": "published-time metadata"
     },
     {
-      "headline": "Omega accuses Elixir of share shenanigans to influence forthcoming leadership vote",
-      "standfirst": "Govt's Takeovers Panel enters stage left",
-      "url": "https://www.energynewsbulletin.net/data/news-analysis/4541073/omega-accuses-elixir-share-shenanigans-influence-forthcoming-leadership-vote",
-      "datePublished": "2026-12-21T13:47:23+08:00",
+      "headline": "Eight bids received in 2025 Otway exploration acreage release still under DISR's consideration",
+      "standfirst": "New basin discoveries could come with great opportunity, but complexities remain",
+      "url": "https://www.energynewsbulletin.net/exploration/news-analysis/4541114/bids-received-2025-otway-exploration-acreage-release-consideration",
+      "datePublished": "2026-12-22T12:21:00+08:00",
       "publication_metadata_source": "published-time metadata"
     },
     {
-      "headline": "Kidston becoming a government-backed funding blackhole?",
-      "standfirst": "The delayed pumped hydro may be following Snowy 2.0’s path",
-      "url": "https://www.energynewsbulletin.net/energy-transition/news-articles/4541068/kidston-government-backed-funding-blackhole",
-      "datePublished": "2026-12-21T12:55:53+08:00",
+      "headline": "Senate NEPA grilling lifts veil on Black Mountain Valhalla regulatory progress",
+      "standfirst": "Contentious fracking proposal still awaiting state and federal approval",
+      "url": "https://www.energynewsbulletin.net/operations/news-articles/4541117/senate-nepa-grilling-lifts-veil-black-mountain-valhalla-regulatory-progress",
+      "datePublished": "2026-12-22T12:35:42+08:00",
       "publication_metadata_source": "published-time metadata"
     },
     {
-      "headline": "Slugcatcher: Kwinana hydrogen flop helps reshape BP",
-      "standfirst": "O’Neill done playing renewable games, requires 15% return on capital",
-      "url": "https://www.energynewsbulletin.net/opinion/opinion-articles/4541057/slugcatcher-kwinana-hydrogen-flop-helps-reshape-bp",
-      "datePublished": "2026-12-21T09:55:52+08:00",
-      "publication_metadata_source": "published-time metadata"
-    },
-    {
-      "headline": "What got you clicking on LinkedIn this year?",
-      "standfirst": "It’s our main shopwindow – what got your noses pressed to the glass?",
-      "url": "https://www.energynewsbulletin.net/operations/news-articles/4541072/clicking-linkedin",
-      "datePublished": "2026-12-21T14:03:30+08:00",
+      "headline": "ASX junior wrap",
+      "standfirst": "ENB's weekly look at what Australian juniors are doing",
+      "url": "https://www.energynewsbulletin.net/global/news-articles/4541118/asx-junior-wrap",
+      "datePublished": "2026-12-22T13:03:21+08:00",
       "publication_metadata_source": "published-time metadata"
     }
   ],
   "unresolved": [],
-  "excluded": [
-    {
-      "headline": "News in brief",
-      "standfirst": "",
-      "url": "https://www.energynewsbulletin.net/global/news-in-brief/4541075/news-brief",
-      "datePublished": "2026-12-21T14:34:50+08:00",
-      "publication_metadata_source": "published-time metadata",
-      "reason": "original publication time is after this collector run/cutoff"
-    }
-  ]
+  "excluded": []
 }
