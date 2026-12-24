@@ -1,65 +1,15 @@
 {
   "schema_version": 1,
   "collector": "legacy ENB homepage date-card parser + authoritative datePublished audit",
-  "generated_at": "2026-12-23T13:36:59.379727+08:00",
+  "generated_at": "2026-12-24T13:30:20.112511+08:00",
   "timezone": "Australia/Perth",
-  "target_date": "2026-12-23",
-  "reporting_window_start": "2026-12-23T00:00:00+08:00",
-  "reporting_window_end": "2026-12-23T13:30:00+08:00",
-  "audit_through": "2026-12-23T13:30:00+08:00",
-  "homepage_candidates": 7,
+  "target_date": "2026-12-24",
+  "reporting_window_start": "2026-12-24T00:00:00+08:00",
+  "reporting_window_end": "2026-12-24T13:30:00+08:00",
+  "audit_through": "2026-12-24T13:30:00+08:00",
+  "homepage_candidates": 0,
   "status": "complete",
-  "stories": [
-    {
-      "headline": "Woodside's Scarborough ships first LNG cargo",
-      "standfirst": "The milestone may make the project that much more attractive to APAC",
-      "url": "https://www.energynewsbulletin.net/operations/news-articles/4541158/woodsides-scarborough-ships-lng-cargo",
-      "datePublished": "2026-12-23T10:22:26+08:00",
-      "publication_metadata_source": "published-time metadata"
-    },
-    {
-      "headline": "Santos implementing emissions remediations at the BW Opal Barossa FPSO",
-      "standfirst": "Move comes in the wake of concerns raised by NOPSEMA over GHG emissions and flaring",
-      "url": "https://www.energynewsbulletin.net/operations/news-analysis/4541160/santos-implementing-emissions-remediations-bw-opal-barossa-fpso",
-      "datePublished": "2026-12-23T10:52:29+08:00",
-      "publication_metadata_source": "published-time metadata"
-    },
-    {
-      "headline": "Six offers received for Pilot-Triangle Energy's Cliff Head assets",
-      "standfirst": "Court grants administrators more time for govt stakeholder talks",
-      "url": "https://www.energynewsbulletin.net/operations/news-analysis/4541164/offers-received-cliff-head-assets",
-      "datePublished": "2026-12-23T13:14:05+08:00",
-      "publication_metadata_source": "published-time metadata"
-    },
-    {
-      "headline": "Date set for Elixir Energy leadership vote",
-      "standfirst": "Omega resolutions to be put to the vote with Elixir's fellow shareholders",
-      "url": "https://www.energynewsbulletin.net/operations/news-analysis/4541157/date-set-elixir-energy-leadership-date",
-      "datePublished": "2026-12-23T10:13:00+08:00",
-      "publication_metadata_source": "published-time metadata"
-    },
-    {
-      "headline": "What got your gears whirring this year from our columnists?",
-      "standfirst": "The big debates, controversies, theories and two-cents that drove clicks",
-      "url": "https://www.energynewsbulletin.net/opinion/opinion-articles/4541173/gears-whirring-columnists",
-      "datePublished": "2026-12-23T13:10:32+08:00",
-      "publication_metadata_source": "published-time metadata"
-    },
-    {
-      "headline": "Movers and shakers",
-      "standfirst": "Who's up, who's down? Who's in, who's out?",
-      "url": "https://www.energynewsbulletin.net/global/news-articles/4541168/movers-shakers",
-      "datePublished": "2026-12-23T12:18:10+08:00",
-      "publication_metadata_source": "published-time metadata"
-    },
-    {
-      "headline": "News in brief",
-      "standfirst": "",
-      "url": "https://www.energynewsbulletin.net/global/news-in-brief/4541171/news-brief",
-      "datePublished": "2026-12-23T12:21:32+08:00",
-      "publication_metadata_source": "published-time metadata"
-    }
-  ],
+  "stories": [],
   "unresolved": [],
   "excluded": []
 }
